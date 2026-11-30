@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-11-30T20:58:16+00:00",
+ "generated_at": "2026-11-30T21:12:34+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-11-30T13:12:23-08:00",
+   "msg": "Nov 30 partnerships batch 3: 3 sent, all delivered",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-11-30T12:58:04-08:00",
    "msg": "Nov 30 liam batch 2: 3 sent (2 delivered, 1 in queue Blatch's)",
    "who": "Cassius"
@@ -3388,18 +3393,13 @@
    "t": "2026-11-20T06:13:32Z",
    "msg": "Reply to Esben Mou (Green & Tonic / Supr Food Kitchen): media kit sent from liam Nov 19",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-19T14:55:28Z",
-   "msg": "Ridgefield Nov 19: 55 scheduled (contact@ 19, liam 18, partnerships 18)",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2260,
-  "drafted": 2254,
-  "sent": 2247,
-  "delivered": 1219,
+  "researched": 2263,
+  "drafted": 2257,
+  "sent": 2250,
+  "delivered": 1222,
   "bounced": 91,
   "replies": 68,
   "sent_today": {
@@ -3494,8 +3494,8 @@
     "bounced": 9
    },
    "CT": {
-    "sent": 463,
-    "delivered": 67,
+    "sent": 465,
+    "delivered": 69,
     "bounced": 18
    },
    "DC": {
@@ -3579,8 +3579,8 @@
     "bounced": 1
    },
    "MT": {
-    "sent": 37,
-    "delivered": 13,
+    "sent": 38,
+    "delivered": 14,
     "bounced": 2
    },
    "NC": {
