@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-11-30T19:36:29+00:00",
+ "generated_at": "2026-11-30T19:40:37+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-11-30T11:40:25-08:00",
+   "msg": "Bounce: Broad Ripple Seafood North & Bar (NXDOMAIN) - contact@",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-11-28T19:28:17Z",
    "msg": "Log Nov 28 partnerships run: 13 sent (9 delivered, 3 bounced, 1 retry)",
    "who": "Cassius"
@@ -3388,11 +3393,6 @@
    "t": "2026-11-18T21:27:56Z",
    "msg": "Outreach Nov 18: +12 sent, 11 delivered (account 3); Primavera in retry queue; reserve Pearl East + Blackstones",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-18T20:25:13Z",
-   "msg": "Outreach Nov 18: reserve 10 researched venues (drafted, account 3)",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
@@ -3400,7 +3400,7 @@
   "drafted": 2252,
   "sent": 2241,
   "delivered": 1215,
-  "bounced": 89,
+  "bounced": 90,
   "replies": 68,
   "sent_today": {},
   "sent_by_day": {
@@ -3534,7 +3534,7 @@
    "IN": {
     "sent": 37,
     "delivered": 1,
-    "bounced": 0
+    "bounced": 1
    },
    "KS": {
     "sent": 11,
