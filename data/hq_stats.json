@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-11-30T23:17:55+00:00",
+ "generated_at": "2026-12-01T20:10:38+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-01T12:10:23-08:00",
+   "msg": "Dec 1 partnerships batch 1: PokePro delivered, Kissho House bounced (550 5.1.1), Lacroix delivered",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-11-30T13:12:23-08:00",
    "msg": "Nov 30 partnerships batch 3: 3 sent, all delivered",
    "who": "Cassius"
@@ -3388,23 +3393,16 @@
    "t": "2026-11-20T21:52:36Z",
    "msg": "Log Stamford live sends, partnerships batch 1 of 5 (Kouzina, Americano, Terra Gaucha), Nov 20",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-20T06:13:32Z",
-   "msg": "Reply to Esben Mou (Green & Tonic / Supr Food Kitchen): media kit sent from liam Nov 19",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2263,
-  "drafted": 2257,
-  "sent": 2250,
-  "delivered": 1222,
-  "bounced": 91,
+  "researched": 2266,
+  "drafted": 2260,
+  "sent": 2253,
+  "delivered": 1224,
+  "bounced": 92,
   "replies": 68,
-  "sent_today": {
-   "liam@yeschefsupply.com": 1
-  },
+  "sent_today": {},
   "sent_by_day": {
    "2026-11-12": {
     "contact@yeschefsupply.com": 24
@@ -3494,8 +3492,8 @@
     "bounced": 9
    },
    "CT": {
-    "sent": 465,
-    "delivered": 69,
+    "sent": 466,
+    "delivered": 70,
     "bounced": 18
    },
    "DC": {
@@ -3639,9 +3637,9 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 40,
-    "delivered": 39,
-    "bounced": 0
+    "sent": 42,
+    "delivered": 40,
+    "bounced": 1
    },
    "RI": {
     "sent": 44,
