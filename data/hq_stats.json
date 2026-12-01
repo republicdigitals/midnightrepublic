@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T21:56:25+00:00",
+ "generated_at": "2026-12-01T22:17:31+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-01T14:17:18-08:00",
+   "msg": "Dec 1 partnerships batch 7: Jerry's Bar, Fork, Forsythia all delivered",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-01T13:56:12-08:00",
    "msg": "Dec 1 partnerships batch 6: Fishtown Social, Middle Child Clubhouse, Emilia all delivered",
    "who": "Cassius"
@@ -3388,18 +3393,13 @@
    "t": "2026-11-21T10:05:38Z",
    "msg": "liam Nov 21 scheduled 13 Stamford (Brennan's, Viva, Tequila Escape, Canard, Fiesta Westside, Coco Cafe, Dhabewala, La Hacienda, Chopsticks, Tutti Pazzi, Tigin, Tiernan's, Wienery)",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-21T09:26:42Z",
-   "msg": "partnerships Nov 21 scheduled 10 (da Graca, Colony Grill, Louie's, Wildacre, Brick Walk, Capuli, Pink Sumo, The Spread, Emilio's, Coffee For Good)",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2281,
-  "drafted": 2275,
-  "sent": 2268,
-  "delivered": 1239,
+  "researched": 2284,
+  "drafted": 2278,
+  "sent": 2271,
+  "delivered": 1242,
   "bounced": 92,
   "replies": 68,
   "sent_today": {},
@@ -3637,8 +3637,8 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 57,
-    "delivered": 55,
+    "sent": 60,
+    "delivered": 58,
     "bounced": 1
    },
    "RI": {
