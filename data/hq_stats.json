@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T21:35:01+00:00",
+ "generated_at": "2026-12-01T21:56:25+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-01T13:56:12-08:00",
+   "msg": "Dec 1 partnerships batch 6: Fishtown Social, Middle Child Clubhouse, Emilia all delivered",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-01T13:34:49-08:00",
    "msg": "Dec 1 partnerships batch 5: Urban Village, Kostas, Elwood all delivered",
    "who": "Cassius"
@@ -3388,18 +3393,13 @@
    "t": "2026-11-21T09:26:42Z",
    "msg": "partnerships Nov 21 scheduled 10 (da Graca, Colony Grill, Louie's, Wildacre, Brick Walk, Capuli, Pink Sumo, The Spread, Emilio's, Coffee For Good)",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-20T23:13:54Z",
-   "msg": "Log top-ups Brasserie Saint Germain, Bianco Rosso, Pausa Caffe (partnerships), Nov 20",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2278,
-  "drafted": 2272,
-  "sent": 2265,
-  "delivered": 1236,
+  "researched": 2281,
+  "drafted": 2275,
+  "sent": 2268,
+  "delivered": 1239,
   "bounced": 92,
   "replies": 68,
   "sent_today": {},
@@ -3637,8 +3637,8 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 54,
-    "delivered": 52,
+    "sent": 57,
+    "delivered": 55,
     "bounced": 1
    },
    "RI": {
