@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T21:13:41+00:00",
+ "generated_at": "2026-12-01T21:35:01+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-01T13:34:49-08:00",
+   "msg": "Dec 1 partnerships batch 5: Urban Village, Kostas, Elwood all delivered",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-01T13:13:27-08:00",
    "msg": "Dec 1 partnerships batch 4: Front Street Cafe, AMA, Medium Rare all delivered",
    "who": "Cassius"
@@ -3388,18 +3393,13 @@
    "t": "2026-11-20T23:13:54Z",
    "msg": "Log top-ups Brasserie Saint Germain, Bianco Rosso, Pausa Caffe (partnerships), Nov 20",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-20T22:56:47Z",
-   "msg": "Log Stamford live sends 9-14 + top-ups Averna, L'Artusi (sent) and Buena Vista (bounced), Nov 20",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2275,
-  "drafted": 2269,
-  "sent": 2262,
-  "delivered": 1233,
+  "researched": 2278,
+  "drafted": 2272,
+  "sent": 2265,
+  "delivered": 1236,
   "bounced": 92,
   "replies": 68,
   "sent_today": {},
@@ -3637,8 +3637,8 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 51,
-    "delivered": 49,
+    "sent": 54,
+    "delivered": 52,
     "bounced": 1
    },
    "RI": {
