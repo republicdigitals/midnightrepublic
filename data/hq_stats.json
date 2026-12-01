@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T23:00:57+00:00",
+ "generated_at": "2026-12-01T23:23:13+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-01T15:22:59-08:00",
+   "msg": "Dec 1 partnerships batch 10: Helm, Baan Thai, Cantina Dos Segundos all delivered - run complete 30/30",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-01T15:00:45-08:00",
    "msg": "Dec 1 partnerships batch 9: Pizzeria Beddia, Cedar Point, Buddakan all delivered",
    "who": "Cassius"
@@ -3388,18 +3393,13 @@
    "t": "2026-11-21T14:45:19Z",
    "msg": "contact@ Nov 21 scheduled 18 top-ups (O'Neill's, Barcelona Wine Bar, Frevo, Rafele Rye, Good News, Rice and Beans, Antonio's, Greer Southern Table, Match Burger Lobster, Reading Room Cafe, Mi Terruno, Antique Garage Rye, Bluebird Taqueria, Sam's Bar and Grill PCNY, Lombardi's Trattoria, Ross Artisanal Bakery, The Lantern, Bar Lupa) - contact@ now 30 for today",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-21T14:30:31Z",
-   "msg": "contact@ Nov 21 scheduled 12 Stamford (Cafe Oo La La, Harbor Point Pizza, Sandwich Maestro, Slice, Winfield Street Coffee, Bedford Street Diner, Hope Pizza, Donut Delight, Half Full Brewery, Pappas Pizza, Stamford Salads, Caffe Bon)",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2290,
-  "drafted": 2284,
-  "sent": 2277,
-  "delivered": 1248,
+  "researched": 2293,
+  "drafted": 2287,
+  "sent": 2280,
+  "delivered": 1251,
   "bounced": 92,
   "replies": 68,
   "sent_today": {},
@@ -3637,8 +3637,8 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 66,
-    "delivered": 64,
+    "sent": 69,
+    "delivered": 67,
     "bounced": 1
    },
    "RI": {
