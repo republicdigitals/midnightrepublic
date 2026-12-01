@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T22:17:31+00:00",
+ "generated_at": "2026-12-01T22:38:50+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-01T14:38:36-08:00",
+   "msg": "Dec 1 partnerships batch 8: Meetinghouse, Zahav, Provenance all delivered",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-01T14:17:18-08:00",
    "msg": "Dec 1 partnerships batch 7: Jerry's Bar, Fork, Forsythia all delivered",
    "who": "Cassius"
@@ -3388,18 +3393,13 @@
    "t": "2026-11-21T10:22:29Z",
    "msg": "liam Nov 21 scheduled 17 top-ups (Elm Street, Taqueria La Picardia, Purdy's, Via Sforza, Poke Boba, That Pasta Club, Edo, Walrus Alley, Blue Cactus, New Crossroads, Le Fat Poodle, Four Chef's Counter, Public Wine Bar, Voila, Genoa Deli, Geronimo, Match)",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-21T10:05:38Z",
-   "msg": "liam Nov 21 scheduled 13 Stamford (Brennan's, Viva, Tequila Escape, Canard, Fiesta Westside, Coco Cafe, Dhabewala, La Hacienda, Chopsticks, Tutti Pazzi, Tigin, Tiernan's, Wienery)",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2284,
-  "drafted": 2278,
-  "sent": 2271,
-  "delivered": 1242,
+  "researched": 2287,
+  "drafted": 2281,
+  "sent": 2274,
+  "delivered": 1245,
   "bounced": 92,
   "replies": 68,
   "sent_today": {},
@@ -3637,8 +3637,8 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 60,
-    "delivered": 58,
+    "sent": 63,
+    "delivered": 61,
     "bounced": 1
    },
    "RI": {
