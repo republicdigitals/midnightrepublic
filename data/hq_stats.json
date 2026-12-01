@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T20:32:05+00:00",
+ "generated_at": "2026-12-01T20:52:24+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-01T12:52:12-08:00",
+   "msg": "Dec 1 partnerships batch 3: DAWA, Revival BBQ, Yanaga all delivered",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-01T12:31:51-08:00",
    "msg": "Dec 1 partnerships batch 2: Tria, Green Eggs, Harper's Garden all delivered",
    "who": "Cassius"
@@ -3388,18 +3393,13 @@
    "t": "2026-11-20T22:20:56Z",
    "msg": "Log Stamford live sends, partnerships 6-8 (Villa Italia, Bobby V's, Chicho's), Nov 20",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-20T22:04:36Z",
-   "msg": "Log Stamford live sends, partnerships 4-5 of 5 (Bedford Hall, Casa Villa), Nov 20",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2269,
-  "drafted": 2263,
-  "sent": 2256,
-  "delivered": 1227,
+  "researched": 2272,
+  "drafted": 2266,
+  "sent": 2259,
+  "delivered": 1230,
   "bounced": 92,
   "replies": 68,
   "sent_today": {},
@@ -3637,8 +3637,8 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 45,
-    "delivered": 43,
+    "sent": 48,
+    "delivered": 46,
     "bounced": 1
    },
    "RI": {
