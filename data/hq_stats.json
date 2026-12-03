@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T08:25:41+00:00",
+ "generated_at": "2026-12-03T08:30:12+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-03T00:29:59-08:00",
+   "msg": "Dec 3 partnerships scheduled batch 5: Korea Taqueria, Vijayawada Mess, Tomo Sushi & Ramen, UNI Japanese Cuisine, Manong (Send Later 6:13-6:28am PT)",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-03T00:25:27-08:00",
    "msg": "Dec 3 partnerships scheduled batch 4: La Roma, CinCin, Kiko's Peruvian Kitchen, Tiffin Fairmount, Bao & Bun Studio (Send Later 5:55-6:10am PT)",
    "who": "Cassius"
@@ -3388,22 +3393,17 @@
    "t": "2026-11-24T23:41:42Z",
    "msg": "Log liam Scottsdale 30 sent Nov 24",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-23T18:48:25Z",
-   "msg": "Nov 23 contact 30",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2313,
-  "drafted": 2307,
-  "sent": 2300,
+  "researched": 2318,
+  "drafted": 2312,
+  "sent": 2305,
   "delivered": 1251,
   "bounced": 92,
   "replies": 68,
   "sent_today": {
-   "partnerships@yeschefsupply.com": 20
+   "partnerships@yeschefsupply.com": 25
   },
   "sent_by_day": {
    "2026-11-13": {
@@ -3464,7 +3464,7 @@
     "liam@yeschefsupply.com": 1
    },
    "2026-12-03": {
-    "partnerships@yeschefsupply.com": 20
+    "partnerships@yeschefsupply.com": 25
    }
   },
   "by_state": {
@@ -3639,7 +3639,7 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 88,
+    "sent": 93,
     "delivered": 67,
     "bounced": 1
    },
