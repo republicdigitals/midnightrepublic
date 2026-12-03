@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T23:23:13+00:00",
+ "generated_at": "2026-12-03T08:12:31+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-03T00:12:16-08:00",
+   "msg": "Dec 3 partnerships scheduled batch 1: Cicala, Doma, Tuna Bar, ZIG ZAG BBQ, Murph's Bar (Send Later 5:00-5:15am PT)",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-01T15:22:59-08:00",
    "msg": "Dec 1 partnerships batch 10: Helm, Baan Thai, Cantina Dos Segundos all delivered - run complete 30/30",
    "who": "Cassius"
@@ -3388,25 +3393,19 @@
    "t": "2026-11-21T15:03:25Z",
    "msg": "partnerships Nov 21 scheduled 20 extra (Between Friends, Brendan's 101, Burgers Shakes and Fries, Cove Beach Grill, Cucina Daniella, Greens on the Go, Heights Pizza, La Calle Arepas Bar, La Taqueria El Chino, Lombardi's, Lyla's, Mia's Breakaway Grill, Papa Joe's, Paparazzi, Paradise Biryani Pointe, Rory's, Sails, Thai Time, Tropical Island Spice, Zucchero Cafe) - partnerships now 30 for today, day total 90",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-21T14:45:19Z",
-   "msg": "contact@ Nov 21 scheduled 18 top-ups (O'Neill's, Barcelona Wine Bar, Frevo, Rafele Rye, Good News, Rice and Beans, Antonio's, Greer Southern Table, Match Burger Lobster, Reading Room Cafe, Mi Terruno, Antique Garage Rye, Bluebird Taqueria, Sam's Bar and Grill PCNY, Lombardi's Trattoria, Ross Artisanal Bakery, The Lantern, Bar Lupa) - contact@ now 30 for today",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2293,
-  "drafted": 2287,
-  "sent": 2280,
+  "researched": 2298,
+  "drafted": 2292,
+  "sent": 2285,
   "delivered": 1251,
   "bounced": 92,
   "replies": 68,
-  "sent_today": {},
+  "sent_today": {
+   "partnerships@yeschefsupply.com": 5
+  },
   "sent_by_day": {
-   "2026-11-12": {
-    "contact@yeschefsupply.com": 24
-   },
    "2026-11-13": {
     "contact@yeschefsupply.com": 64
    },
@@ -3463,6 +3462,9 @@
    },
    "2026-11-30": {
     "liam@yeschefsupply.com": 1
+   },
+   "2026-12-03": {
+    "partnerships@yeschefsupply.com": 5
    }
   },
   "by_state": {
@@ -3637,7 +3639,7 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 69,
+    "sent": 74,
     "delivered": 67,
     "bounced": 1
    },
