@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T08:12:31+00:00",
+ "generated_at": "2026-12-03T08:16:52+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-03T00:16:39-08:00",
+   "msg": "Dec 3 partnerships scheduled batch 2: Kinto, Ekta, Suya Suya, Libertee Grounds, Emmett (Send Later 5:18-5:33am PT)",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-03T00:12:16-08:00",
    "msg": "Dec 3 partnerships scheduled batch 1: Cicala, Doma, Tuna Bar, ZIG ZAG BBQ, Murph's Bar (Send Later 5:00-5:15am PT)",
    "who": "Cassius"
@@ -3388,22 +3393,17 @@
    "t": "2026-11-23T12:40:49Z",
    "msg": "Outreach: +30 scheduled liam (Hartford, Nov 23)",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-21T15:03:25Z",
-   "msg": "partnerships Nov 21 scheduled 20 extra (Between Friends, Brendan's 101, Burgers Shakes and Fries, Cove Beach Grill, Cucina Daniella, Greens on the Go, Heights Pizza, La Calle Arepas Bar, La Taqueria El Chino, Lombardi's, Lyla's, Mia's Breakaway Grill, Papa Joe's, Paparazzi, Paradise Biryani Pointe, Rory's, Sails, Thai Time, Tropical Island Spice, Zucchero Cafe) - partnerships now 30 for today, day total 90",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2298,
-  "drafted": 2292,
-  "sent": 2285,
+  "researched": 2303,
+  "drafted": 2297,
+  "sent": 2290,
   "delivered": 1251,
   "bounced": 92,
   "replies": 68,
   "sent_today": {
-   "partnerships@yeschefsupply.com": 5
+   "partnerships@yeschefsupply.com": 10
   },
   "sent_by_day": {
    "2026-11-13": {
@@ -3464,7 +3464,7 @@
     "liam@yeschefsupply.com": 1
    },
    "2026-12-03": {
-    "partnerships@yeschefsupply.com": 5
+    "partnerships@yeschefsupply.com": 10
    }
   },
   "by_state": {
@@ -3639,7 +3639,7 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 74,
+    "sent": 79,
     "delivered": 67,
     "bounced": 1
    },
