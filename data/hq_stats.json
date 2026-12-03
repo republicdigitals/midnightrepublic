@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T08:30:12+00:00",
+ "generated_at": "2026-12-03T08:34:56+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-03T00:34:43-08:00",
+   "msg": "Dec 3 partnerships scheduled batch 6: Brooklyn Bowl Philadelphia, Spoons Sushi & Hibachi Express, Fringe Bar, In Crust We Trust, Olea (Send Later 6:32-6:46am PT) \u2014 partnerships 30/30 complete",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-03T00:29:59-08:00",
    "msg": "Dec 3 partnerships scheduled batch 5: Korea Taqueria, Vijayawada Mess, Tomo Sushi & Ramen, UNI Japanese Cuisine, Manong (Send Later 6:13-6:28am PT)",
    "who": "Cassius"
@@ -3388,22 +3393,17 @@
    "t": "2026-11-25T00:22:14Z",
    "msg": "Log partnerships Scottsdale 30 sent Nov 24",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-24T23:41:42Z",
-   "msg": "Log liam Scottsdale 30 sent Nov 24",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2318,
-  "drafted": 2312,
-  "sent": 2305,
+  "researched": 2323,
+  "drafted": 2317,
+  "sent": 2310,
   "delivered": 1251,
   "bounced": 92,
   "replies": 68,
   "sent_today": {
-   "partnerships@yeschefsupply.com": 25
+   "partnerships@yeschefsupply.com": 30
   },
   "sent_by_day": {
    "2026-11-13": {
@@ -3464,7 +3464,7 @@
     "liam@yeschefsupply.com": 1
    },
    "2026-12-03": {
-    "partnerships@yeschefsupply.com": 25
+    "partnerships@yeschefsupply.com": 30
    }
   },
   "by_state": {
@@ -3639,7 +3639,7 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 93,
+    "sent": 98,
     "delivered": 67,
     "bounced": 1
    },
