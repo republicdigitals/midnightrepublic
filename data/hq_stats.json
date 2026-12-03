@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T08:21:03+00:00",
+ "generated_at": "2026-12-03T08:25:41+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-03T00:25:27-08:00",
+   "msg": "Dec 3 partnerships scheduled batch 4: La Roma, CinCin, Kiko's Peruvian Kitchen, Tiffin Fairmount, Bao & Bun Studio (Send Later 5:55-6:10am PT)",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-03T00:20:51-08:00",
    "msg": "Dec 3 partnerships scheduled batch 3: LMNO, Lloyd Whiskey Bar, La Chinesca, SET NoLibs, Terakawa Ramen (Send Later 5:37-5:51am PT)",
    "who": "Cassius"
@@ -3388,22 +3393,17 @@
    "t": "2026-11-23T18:48:25Z",
    "msg": "Nov 23 contact 30",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-23T18:08:54Z",
-   "msg": "Nov 23 partnerships 30",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2308,
-  "drafted": 2302,
-  "sent": 2295,
+  "researched": 2313,
+  "drafted": 2307,
+  "sent": 2300,
   "delivered": 1251,
   "bounced": 92,
   "replies": 68,
   "sent_today": {
-   "partnerships@yeschefsupply.com": 15
+   "partnerships@yeschefsupply.com": 20
   },
   "sent_by_day": {
    "2026-11-13": {
@@ -3464,7 +3464,7 @@
     "liam@yeschefsupply.com": 1
    },
    "2026-12-03": {
-    "partnerships@yeschefsupply.com": 15
+    "partnerships@yeschefsupply.com": 20
    }
   },
   "by_state": {
@@ -3599,7 +3599,7 @@
     "bounced": 0
    },
    "NJ": {
-    "sent": 57,
+    "sent": 58,
     "delivered": 9,
     "bounced": 3
    },
@@ -3639,7 +3639,7 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 84,
+    "sent": 88,
     "delivered": 67,
     "bounced": 1
    },
