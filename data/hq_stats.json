@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T17:13:53+00:00",
+ "generated_at": "2026-12-07T22:33:02+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-07T14:32:50-08:00",
+   "msg": "Dec 7 partnerships 30 live part 1 (6)",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-07T09:13:38-08:00",
    "msg": "Dec 7 contact 30 live",
    "who": "Cassius"
@@ -3388,19 +3393,14 @@
    "t": "2026-11-25T08:17:26Z",
    "msg": "Wed Nov 25 partnerships 28 scheduled (Naperville 31-48 minus Surya + 10 held Scottsdale cleared)",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-25T07:49:55Z",
-   "msg": "Wed Nov 25 liam 30 scheduled (Naperville 1-30)",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2383,
-  "drafted": 2377,
-  "sent": 2370,
-  "delivered": 1278,
-  "bounced": 94,
+  "researched": 2389,
+  "drafted": 2383,
+  "sent": 2376,
+  "delivered": 1283,
+  "bounced": 95,
   "replies": 68,
   "sent_today": {
    "liam@yeschefsupply.com": 30,
@@ -3641,9 +3641,9 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 150,
-    "delivered": 89,
-    "bounced": 2
+    "sent": 156,
+    "delivered": 94,
+    "bounced": 3
    },
    "RI": {
     "sent": 44,
