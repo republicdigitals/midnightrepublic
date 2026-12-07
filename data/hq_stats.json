@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T08:34:56+00:00",
+ "generated_at": "2026-12-07T16:04:46+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-07T08:04:27-08:00",
+   "msg": "Dec 7 liam 30 scheduled",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-03T00:34:43-08:00",
    "msg": "Dec 3 partnerships scheduled batch 6: Brooklyn Bowl Philadelphia, Spoons Sushi & Hibachi Express, Fringe Bar, In Crust We Trust, Olea (Send Later 6:32-6:46am PT) \u2014 partnerships 30/30 complete",
    "who": "Cassius"
@@ -3388,27 +3393,19 @@
    "t": "2026-11-25T00:56:12Z",
    "msg": "Log contact@ Scottsdale 30 sent Nov 24",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-25T00:22:14Z",
-   "msg": "Log partnerships Scottsdale 30 sent Nov 24",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2323,
-  "drafted": 2317,
-  "sent": 2310,
+  "researched": 2353,
+  "drafted": 2347,
+  "sent": 2340,
   "delivered": 1251,
   "bounced": 92,
   "replies": 68,
   "sent_today": {
-   "partnerships@yeschefsupply.com": 30
+   "liam@yeschefsupply.com": 30
   },
   "sent_by_day": {
-   "2026-11-13": {
-    "contact@yeschefsupply.com": 64
-   },
    "2026-11-16": {
     "liam@yeschefsupply.com": 57,
     "contact@jackdinningroom.com": 23,
@@ -3465,6 +3462,9 @@
    },
    "2026-12-03": {
     "partnerships@yeschefsupply.com": 30
+   },
+   "2026-12-07": {
+    "liam@yeschefsupply.com": 30
    }
   },
   "by_state": {
@@ -3494,7 +3494,7 @@
     "bounced": 9
    },
    "CT": {
-    "sent": 466,
+    "sent": 468,
     "delivered": 70,
     "bounced": 18
    },
@@ -3639,7 +3639,7 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 98,
+    "sent": 126,
     "delivered": 67,
     "bounced": 1
    },
