@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T16:04:46+00:00",
+ "generated_at": "2026-12-07T17:13:53+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-07T09:13:38-08:00",
+   "msg": "Dec 7 contact 30 live",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-07T08:04:27-08:00",
    "msg": "Dec 7 liam 30 scheduled",
    "who": "Cassius"
@@ -3388,22 +3393,18 @@
    "t": "2026-11-25T07:49:55Z",
    "msg": "Wed Nov 25 liam 30 scheduled (Naperville 1-30)",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-25T00:56:12Z",
-   "msg": "Log contact@ Scottsdale 30 sent Nov 24",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2353,
-  "drafted": 2347,
-  "sent": 2340,
-  "delivered": 1251,
-  "bounced": 92,
+  "researched": 2383,
+  "drafted": 2377,
+  "sent": 2370,
+  "delivered": 1278,
+  "bounced": 94,
   "replies": 68,
   "sent_today": {
-   "liam@yeschefsupply.com": 30
+   "liam@yeschefsupply.com": 30,
+   "contact@yeschefsupply.com": 1
   },
   "sent_by_day": {
    "2026-11-16": {
@@ -3464,7 +3465,8 @@
     "partnerships@yeschefsupply.com": 30
    },
    "2026-12-07": {
-    "liam@yeschefsupply.com": 30
+    "liam@yeschefsupply.com": 30,
+    "contact@yeschefsupply.com": 1
    }
   },
   "by_state": {
@@ -3494,9 +3496,9 @@
     "bounced": 9
    },
    "CT": {
-    "sent": 468,
-    "delivered": 70,
-    "bounced": 18
+    "sent": 472,
+    "delivered": 73,
+    "bounced": 19
    },
    "DC": {
     "sent": 10,
@@ -3599,8 +3601,8 @@
     "bounced": 0
    },
    "NJ": {
-    "sent": 58,
-    "delivered": 9,
+    "sent": 60,
+    "delivered": 11,
     "bounced": 3
    },
    "NM": {
@@ -3639,9 +3641,9 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 126,
-    "delivered": 67,
-    "bounced": 1
+    "sent": 150,
+    "delivered": 89,
+    "bounced": 2
    },
    "RI": {
     "sent": 44,
