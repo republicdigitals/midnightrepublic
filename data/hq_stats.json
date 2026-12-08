@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T22:33:02+00:00",
+ "generated_at": "2026-12-08T00:21:07+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-07T16:20:54-08:00",
+   "msg": "Dec 7 partnerships 30 live part 2 (24)",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-07T14:32:50-08:00",
    "msg": "Dec 7 partnerships 30 live part 1 (6)",
    "who": "Cassius"
@@ -3388,23 +3393,19 @@
    "t": "2026-11-25T08:17:47Z",
    "msg": "Wed Nov 25 partnerships Pa'La Kitchen Downtown (missed in first append)",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-25T08:17:26Z",
-   "msg": "Wed Nov 25 partnerships 28 scheduled (Naperville 31-48 minus Surya + 10 held Scottsdale cleared)",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2389,
-  "drafted": 2383,
-  "sent": 2376,
-  "delivered": 1283,
+  "researched": 2413,
+  "drafted": 2407,
+  "sent": 2400,
+  "delivered": 1306,
   "bounced": 95,
   "replies": 68,
   "sent_today": {
    "liam@yeschefsupply.com": 30,
-   "contact@yeschefsupply.com": 1
+   "contact@yeschefsupply.com": 1,
+   "partnerships@yeschefsupply.com": 1
   },
   "sent_by_day": {
    "2026-11-16": {
@@ -3466,7 +3467,8 @@
    },
    "2026-12-07": {
     "liam@yeschefsupply.com": 30,
-    "contact@yeschefsupply.com": 1
+    "contact@yeschefsupply.com": 1,
+    "partnerships@yeschefsupply.com": 1
    }
   },
   "by_state": {
@@ -3601,8 +3603,8 @@
     "bounced": 0
    },
    "NJ": {
-    "sent": 60,
-    "delivered": 11,
+    "sent": 61,
+    "delivered": 12,
     "bounced": 3
    },
    "NM": {
@@ -3641,8 +3643,8 @@
     "bounced": 1
    },
    "PA": {
-    "sent": 156,
-    "delivered": 94,
+    "sent": 179,
+    "delivered": 116,
     "bounced": 3
    },
    "RI": {
