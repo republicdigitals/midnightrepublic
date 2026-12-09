@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T19:31:49+00:00",
+ "generated_at": "2026-12-09T19:36:31+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-09T11:36:12-08:00",
+   "msg": "Dec 9 partnerships link run part 2: RoofTop at Exchange Place live send",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-09T11:31:35-08:00",
    "msg": "Dec 9 partnerships link run part 1: 10 live sends",
    "who": "Cassius"
@@ -3388,18 +3393,13 @@
    "t": "2026-11-25T13:55:08Z",
    "msg": "Wed Nov 25 contact@ top-up 27 scheduled (Carmel 1-27)",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-25T08:22:35Z",
-   "msg": "Wed Nov 25 contact@ 3 scheduled (Naperville IG-cleared: Kiku, House of Emperor, Potter's Place)",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2423,
-  "drafted": 2417,
-  "sent": 2410,
-  "delivered": 1316,
+  "researched": 2424,
+  "drafted": 2418,
+  "sent": 2411,
+  "delivered": 1317,
   "bounced": 95,
   "replies": 68,
   "sent_today": {},
@@ -3599,8 +3599,8 @@
     "bounced": 0
    },
    "NJ": {
-    "sent": 66,
-    "delivered": 17,
+    "sent": 67,
+    "delivered": 18,
     "bounced": 3
    },
    "NM": {
