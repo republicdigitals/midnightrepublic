@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T19:55:05+00:00",
+ "generated_at": "2026-12-09T20:00:23+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-09T12:00:11-08:00",
+   "msg": "Dec 9 partnerships link run part 5: Little Tijuana, Babbo, Victory, Felina (4 rows)",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-09T11:54:53-08:00",
    "msg": "Dec 9 partnerships link run part 4: Castell through RH Rooftop (6 rows)",
    "who": "Cassius"
@@ -3388,19 +3393,14 @@
    "t": "2026-11-28T19:28:17Z",
    "msg": "Log Nov 28 partnerships run: 13 sent (9 delivered, 3 bounced, 1 retry)",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-26T13:07:14Z",
-   "msg": "Nov 26 partnerships: 26 scheduled for Thu Nov 26, 7:00-8:28am PT",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2439,
-  "drafted": 2433,
-  "sent": 2426,
-  "delivered": 1330,
-  "bounced": 96,
+  "researched": 2443,
+  "drafted": 2437,
+  "sent": 2430,
+  "delivered": 1333,
+  "bounced": 97,
   "replies": 68,
   "sent_today": {
    "partnerships@yeschefsupply.com": 1
@@ -3598,8 +3598,8 @@
     "bounced": 0
    },
    "NJ": {
-    "sent": 73,
-    "delivered": 23,
+    "sent": 76,
+    "delivered": 26,
     "bounced": 4
    },
    "NM": {
@@ -3613,9 +3613,9 @@
     "bounced": 4
    },
    "NY": {
-    "sent": 147,
+    "sent": 148,
     "delivered": 54,
-    "bounced": 2
+    "bounced": 3
    },
    "OH": {
     "sent": 1,
