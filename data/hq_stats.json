@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T00:21:07+00:00",
+ "generated_at": "2026-12-09T19:31:49+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-09T11:31:35-08:00",
+   "msg": "Dec 9 partnerships link run part 1: 10 live sends",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-07T16:20:54-08:00",
    "msg": "Dec 7 partnerships 30 live part 2 (24)",
    "who": "Cassius"
@@ -3388,25 +3393,16 @@
    "t": "2026-11-25T08:22:35Z",
    "msg": "Wed Nov 25 contact@ 3 scheduled (Naperville IG-cleared: Kiku, House of Emperor, Potter's Place)",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-25T08:17:47Z",
-   "msg": "Wed Nov 25 partnerships Pa'La Kitchen Downtown (missed in first append)",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2413,
-  "drafted": 2407,
-  "sent": 2400,
-  "delivered": 1306,
+  "researched": 2423,
+  "drafted": 2417,
+  "sent": 2410,
+  "delivered": 1316,
   "bounced": 95,
   "replies": 68,
-  "sent_today": {
-   "liam@yeschefsupply.com": 30,
-   "contact@yeschefsupply.com": 1,
-   "partnerships@yeschefsupply.com": 1
-  },
+  "sent_today": {},
   "sent_by_day": {
    "2026-11-16": {
     "liam@yeschefsupply.com": 57,
@@ -3603,8 +3599,8 @@
     "bounced": 0
    },
    "NJ": {
-    "sent": 61,
-    "delivered": 12,
+    "sent": 66,
+    "delivered": 17,
     "bounced": 3
    },
    "NM": {
@@ -3618,8 +3614,8 @@
     "bounced": 4
    },
    "NY": {
-    "sent": 133,
-    "delivered": 41,
+    "sent": 138,
+    "delivered": 46,
     "bounced": 2
    },
    "OH": {
