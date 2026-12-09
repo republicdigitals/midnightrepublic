@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T19:36:31+00:00",
+ "generated_at": "2026-12-09T19:44:32+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-09T11:44:19-08:00",
+   "msg": "Dec 9 partnerships link run part 3: Paradise Club through Valerie (9 rows)",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-09T11:36:12-08:00",
    "msg": "Dec 9 partnerships link run part 2: RoofTop at Exchange Place live send",
    "who": "Cassius"
@@ -3388,28 +3393,19 @@
    "t": "2026-11-26T12:39:12Z",
    "msg": "Nov 26 liam 30 scheduled (Greenwich 14 + Westport 16)",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-25T13:55:08Z",
-   "msg": "Wed Nov 25 contact@ top-up 27 scheduled (Carmel 1-27)",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2424,
-  "drafted": 2418,
-  "sent": 2411,
-  "delivered": 1317,
-  "bounced": 95,
+  "researched": 2433,
+  "drafted": 2427,
+  "sent": 2420,
+  "delivered": 1324,
+  "bounced": 96,
   "replies": 68,
-  "sent_today": {},
+  "sent_today": {
+   "partnerships@yeschefsupply.com": 1
+  },
   "sent_by_day": {
-   "2026-11-16": {
-    "liam@yeschefsupply.com": 57,
-    "contact@jackdinningroom.com": 23,
-    "partnerships@yeschefsupply.com": 49,
-    "contact@yeschefsupply.com": 6
-   },
    "2026-11-17": {
     "contact@yeschefsupply.com": 30,
     "contact@jackdinningroom.com": 1
@@ -3464,6 +3460,9 @@
    "2026-12-07": {
     "liam@yeschefsupply.com": 30,
     "contact@yeschefsupply.com": 1,
+    "partnerships@yeschefsupply.com": 1
+   },
+   "2026-12-09": {
     "partnerships@yeschefsupply.com": 1
    }
   },
@@ -3599,9 +3598,9 @@
     "bounced": 0
    },
    "NJ": {
-    "sent": 67,
-    "delivered": 18,
-    "bounced": 3
+    "sent": 73,
+    "delivered": 23,
+    "bounced": 4
    },
    "NM": {
     "sent": 136,
@@ -3614,8 +3613,8 @@
     "bounced": 4
    },
    "NY": {
-    "sent": 138,
-    "delivered": 46,
+    "sent": 141,
+    "delivered": 48,
     "bounced": 2
    },
    "OH": {
