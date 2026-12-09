@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T20:00:23+00:00",
+ "generated_at": "2026-12-09T20:40:44+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-09T12:40:23-08:00",
+   "msg": "Dec 9 liam link run: 7 sent live",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-09T12:00:11-08:00",
    "msg": "Dec 9 partnerships link run part 5: Little Tijuana, Babbo, Victory, Felina (4 rows)",
    "who": "Cassius"
@@ -3388,18 +3393,13 @@
    "t": "2026-11-30T11:40:25-08:00",
    "msg": "Bounce: Broad Ripple Seafood North & Bar (NXDOMAIN) - contact@",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-28T19:28:17Z",
-   "msg": "Log Nov 28 partnerships run: 13 sent (9 delivered, 3 bounced, 1 retry)",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2443,
-  "drafted": 2437,
-  "sent": 2430,
-  "delivered": 1333,
+  "researched": 2450,
+  "drafted": 2444,
+  "sent": 2437,
+  "delivered": 1340,
   "bounced": 97,
   "replies": 68,
   "sent_today": {
@@ -3598,8 +3598,8 @@
     "bounced": 0
    },
    "NJ": {
-    "sent": 76,
-    "delivered": 26,
+    "sent": 80,
+    "delivered": 30,
     "bounced": 4
    },
    "NM": {
@@ -3613,8 +3613,8 @@
     "bounced": 4
    },
    "NY": {
-    "sent": 148,
-    "delivered": 54,
+    "sent": 151,
+    "delivered": 57,
     "bounced": 3
    },
    "OH": {
