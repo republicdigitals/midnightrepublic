@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T19:44:32+00:00",
+ "generated_at": "2026-12-09T19:55:05+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-09T11:54:53-08:00",
+   "msg": "Dec 9 partnerships link run part 4: Castell through RH Rooftop (6 rows)",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-09T11:44:19-08:00",
    "msg": "Dec 9 partnerships link run part 3: Paradise Club through Valerie (9 rows)",
    "who": "Cassius"
@@ -3388,18 +3393,13 @@
    "t": "2026-11-26T13:07:14Z",
    "msg": "Nov 26 partnerships: 26 scheduled for Thu Nov 26, 7:00-8:28am PT",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-26T12:39:12Z",
-   "msg": "Nov 26 liam 30 scheduled (Greenwich 14 + Westport 16)",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2433,
-  "drafted": 2427,
-  "sent": 2420,
-  "delivered": 1324,
+  "researched": 2439,
+  "drafted": 2433,
+  "sent": 2426,
+  "delivered": 1330,
   "bounced": 96,
   "replies": 68,
   "sent_today": {
@@ -3613,8 +3613,8 @@
     "bounced": 4
    },
    "NY": {
-    "sent": 141,
-    "delivered": 48,
+    "sent": 147,
+    "delivered": 54,
     "bounced": 2
    },
    "OH": {
