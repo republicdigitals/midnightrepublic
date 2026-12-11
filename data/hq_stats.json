@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T20:37:55+00:00",
+ "generated_at": "2026-12-11T21:39:21+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-11T13:39:07-08:00",
+   "msg": "Dec 11 contact@ link run: 9 sent live and verified (McPhee's through Finca), session ended, 10 remaining queued",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-11T12:37:41-08:00",
    "msg": "Fix Buona Tavola email typo in Dec 11 row",
    "who": "Cassius"
@@ -3388,18 +3393,13 @@
    "t": "2026-12-01T12:10:23-08:00",
    "msg": "Dec 1 partnerships batch 1: PokePro delivered, Kissho House bounced (550 5.1.1), Lacroix delivered",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-11-30T13:12:23-08:00",
-   "msg": "Nov 30 partnerships batch 3: 3 sent, all delivered",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2490,
-  "drafted": 2484,
-  "sent": 2477,
-  "delivered": 1379,
+  "researched": 2499,
+  "drafted": 2493,
+  "sent": 2486,
+  "delivered": 1388,
   "bounced": 97,
   "replies": 68,
   "sent_today": {
@@ -3482,8 +3482,8 @@
     "bounced": 0
    },
    "CA": {
-    "sent": 145,
-    "delivered": 140,
+    "sent": 154,
+    "delivered": 149,
     "bounced": 2
    },
    "CO": {
