@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T21:49:28+00:00",
+ "generated_at": "2026-12-16T19:02:47+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-16T11:02:28-08:00",
+   "msg": "Dec 16 partnerships inbox sweep: 7 previously unlogged bounces recorded and suppressed",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-11T13:49:15-08:00",
    "msg": "Dec 11 contact@ link run complete: remaining 10 sent live and verified after re-sign-in (Spice of Life through Ciao Papi), 19/19 total",
    "who": "Cassius"
@@ -3388,11 +3393,6 @@
    "t": "2026-12-01T12:52:12-08:00",
    "msg": "Dec 1 partnerships batch 3: DAWA, Revival BBQ, Yanaga all delivered",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-12-01T12:31:51-08:00",
-   "msg": "Dec 1 partnerships batch 2: Tria, Green Eggs, Harper's Garden all delivered",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
@@ -3400,11 +3400,9 @@
   "drafted": 2503,
   "sent": 2496,
   "delivered": 1398,
-  "bounced": 97,
+  "bounced": 104,
   "replies": 68,
-  "sent_today": {
-   "partnerships@yeschefsupply.com": 1
-  },
+  "sent_today": {},
   "sent_by_day": {
    "2026-11-18": {
     "contact@yeschefsupply.com": 30,
@@ -3494,7 +3492,7 @@
    "CT": {
     "sent": 472,
     "delivered": 73,
-    "bounced": 19
+    "bounced": 20
    },
    "DC": {
     "sent": 10,
@@ -3534,7 +3532,7 @@
    "IN": {
     "sent": 37,
     "delivered": 1,
-    "bounced": 1
+    "bounced": 3
    },
    "KS": {
     "sent": 11,
@@ -3639,7 +3637,7 @@
    "PA": {
     "sent": 179,
     "delivered": 116,
-    "bounced": 3
+    "bounced": 7
    },
    "RI": {
     "sent": 44,
