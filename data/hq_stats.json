@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T19:02:47+00:00",
+ "generated_at": "2026-12-16T20:02:08+00:00",
  "leads": {
   "total": 1045,
   "with_email": 1027,
@@ -3245,6 +3245,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-16T12:01:54-08:00",
+   "msg": "Dec 16 liam inbox sweep: 8 bounce addresses recorded and suppressed",
+   "who": "Cassius"
+  },
+  {
    "t": "2026-12-16T11:02:28-08:00",
    "msg": "Dec 16 partnerships inbox sweep: 7 previously unlogged bounces recorded and suppressed",
    "who": "Cassius"
@@ -3388,19 +3393,14 @@
    "t": "2026-12-01T13:13:27-08:00",
    "msg": "Dec 1 partnerships batch 4: Front Street Cafe, AMA, Medium Rare all delivered",
    "who": "Cassius"
-  },
-  {
-   "t": "2026-12-01T12:52:12-08:00",
-   "msg": "Dec 1 partnerships batch 3: DAWA, Revival BBQ, Yanaga all delivered",
-   "who": "Cassius"
   }
  ],
  "sent_log": {
-  "researched": 2509,
-  "drafted": 2503,
-  "sent": 2496,
+  "researched": 2512,
+  "drafted": 2506,
+  "sent": 2499,
   "delivered": 1398,
-  "bounced": 104,
+  "bounced": 112,
   "replies": 68,
   "sent_today": {},
   "sent_by_day": {
@@ -3492,7 +3492,7 @@
    "CT": {
     "sent": 472,
     "delivered": 73,
-    "bounced": 20
+    "bounced": 22
    },
    "DC": {
     "sent": 10,
@@ -3527,7 +3527,7 @@
    "IL": {
     "sent": 51,
     "delivered": 0,
-    "bounced": 0
+    "bounced": 1
    },
    "IN": {
     "sent": 37,
@@ -3610,9 +3610,9 @@
     "bounced": 4
    },
    "NY": {
-    "sent": 156,
+    "sent": 159,
     "delivered": 62,
-    "bounced": 3
+    "bounced": 7
    },
    "OH": {
     "sent": 1,
@@ -3637,7 +3637,7 @@
    "PA": {
     "sent": 179,
     "delivered": 116,
-    "bounced": 7
+    "bounced": 8
    },
    "RI": {
     "sent": 44,
